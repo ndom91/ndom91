@@ -23,11 +23,11 @@ Building super-human support with [Plain](https://plain.com) and side projects l
 ### Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/ndom91/android-hn/pull/1) in [ndom91/android-hn](https://github.com/ndom91/android-hn)
-2. 🚀 Published release [hn2 test build (before versioning)](https://github.com/ndom91/android-hn/releases/tag/v0.1.0-debug) in [ndom91/android-hn](https://github.com/ndom91/android-hn)
-3. 💪 Opened PR [#1](https://github.com/ndom91/android-hn/pull/1) in [ndom91/android-hn](https://github.com/ndom91/android-hn)
-4. 🎉 Merged PR [#13](https://github.com/ndom91/llama-dash/pull/13) in [ndom91/llama-dash](https://github.com/ndom91/llama-dash)
-5. 💪 Opened PR [#13](https://github.com/ndom91/llama-dash/pull/13) in [ndom91/llama-dash](https://github.com/ndom91/llama-dash)
+1. 🗣 Commented on [#4](https://github.com/ndom91/domino-news/pull/4#issuecomment-7258653662) in [ndom91/domino-news](https://github.com/ndom91/domino-news)
+2. 🎉 Merged PR [#8](https://github.com/phil-r/awesome-hacker-news/pull/8) in [phil-r/awesome-hacker-news](https://github.com/phil-r/awesome-hacker-news)
+3. 💪 Opened PR [#8](https://github.com/phil-r/awesome-hacker-news/pull/8) in [phil-r/awesome-hacker-news](https://github.com/phil-r/awesome-hacker-news)
+4. 💪 Opened PR [#147](https://github.com/cheeaun/awesome-hacker-news/pull/147) in [cheeaun/awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news)
+5. 🎉 Merged PR [#1](https://github.com/ndom91/android-hn/pull/1) in [ndom91/android-hn](https://github.com/ndom91/android-hn)
 <!--END_SECTION:activity-->
 
 🔩 [nixconfig](https://github.com/ndom91/nixos-config) | [dotfiles](https://github.com/ndom91/dotfiles)
