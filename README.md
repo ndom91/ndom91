@@ -1,7 +1,6 @@
-
-<a href="https://github.com/ndom91"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/GitHub-%40ndom91-181717.svg?logo=github&amp;variant=branded&amp;size=sm&amp;mode=dark&amp;theme=slate"><img alt="GitHub" src="https://www.shieldcn.dev/badge/GitHub-%40ndom91-181717.svg?logo=github&amp;variant=branded&amp;size=sm&amp;mode=light&amp;theme=slate"></picture></a>
-<a href="https://bsky.app/profile/ndo.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Bluesky-Bluesky-0085FF.svg?logo=bluesky&amp;variant=branded&amp;size=sm&amp;mode=dark"><img alt="Bluesky" src="https://www.shieldcn.dev/badge/Bluesky-Bluesky-0085FF.svg?logo=bluesky&amp;variant=branded&amp;size=sm&amp;mode=light"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/github-@ndo.dev-abcde3.svg?variant=outline&amp;mode=dark"><img alt="badge" src="https://shieldcn.dev/badge/github-@ndo.dev-abcde3.svg?variant=outline&amp;mode=light"></picture>
+<a href="https://github.com/ndom91"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/github-ndom91.svg?logo=ri%3AFaGithub&amp;brand=github&amp;mode=dark"><img alt="badge" src="https://shieldcn.dev/badge/github-ndom91.svg?logo=ri%3AFaGithub&amp;brand=github&amp;mode=light"></picture></a>
+<a href="https://bsky.app/profile/ndo.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/bsky-ndo.dev.svg?logo=bluesky&amp;brand=bluesky&amp;mode=dark"><img alt="badge" src="https://shieldcn.dev/badge/bsky-ndo.dev.svg?logo=bluesky&amp;brand=bluesky&amp;mode=light"></picture></a>
+<a href="mailto:github@domain.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/github-@ndo.dev.svg?theme=red&amp;logo=ri%3AFiMail&amp;mode=dark"><img alt="badge" src="https://shieldcn.dev/badge/github-@ndo.dev.svg?theme=red&amp;logo=ri%3AFiMail&amp;mode=light"></picture></a>
 
 
 ### Currently Working On..
