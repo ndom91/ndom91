@@ -26,8 +26,8 @@ Building super-human support with [Plain](https://plain.com) and side projects l
 ### Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#147](https://github.com/cheeaun/awesome-hacker-news/pull/147) in [cheeaun/awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news)
-2. 🗣 Commented on [#4](https://github.com/ndom91/domino-wire/pull/4#issuecomment-7258653662) in [ndom91/domino-wire](https://github.com/ndom91/domino-wire)
+1. 🎉 Merged PR [#1](https://github.com/ndom91/AgentPot/pull/1) in [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
+2. 💪 Opened PR [#1](https://github.com/ndom91/AgentPot/pull/1) in [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
 3. 🎉 Merged PR [#8](https://github.com/phil-r/awesome-hacker-news/pull/8) in [phil-r/awesome-hacker-news](https://github.com/phil-r/awesome-hacker-news)
 4. 💪 Opened PR [#8](https://github.com/phil-r/awesome-hacker-news/pull/8) in [phil-r/awesome-hacker-news](https://github.com/phil-r/awesome-hacker-news)
 5. 💪 Opened PR [#147](https://github.com/cheeaun/awesome-hacker-news/pull/147) in [cheeaun/awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news)
