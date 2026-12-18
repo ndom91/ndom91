@@ -26,11 +26,11 @@ Building super-human support with [Plain](https://plain.com) and side projects l
 ### Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/ndom91/AgentPot/pull/1) in [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
-2. 💪 Opened PR [#1](https://github.com/ndom91/AgentPot/pull/1) in [ndom91/AgentPot](https://github.com/ndom91/AgentPot)
-3. 🎉 Merged PR [#8](https://github.com/phil-r/awesome-hacker-news/pull/8) in [phil-r/awesome-hacker-news](https://github.com/phil-r/awesome-hacker-news)
-4. 💪 Opened PR [#8](https://github.com/phil-r/awesome-hacker-news/pull/8) in [phil-r/awesome-hacker-news](https://github.com/phil-r/awesome-hacker-news)
-5. 💪 Opened PR [#147](https://github.com/cheeaun/awesome-hacker-news/pull/147) in [cheeaun/awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news)
+1. 🔒 Closed issue [#8](https://github.com/ndom91/svelte-infinite/issues/8) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+2. 🗣 Commented on [#8](https://github.com/ndom91/svelte-infinite/issues/8#issuecomment-7847561107) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+3. 🔒 Closed issue [#10](https://github.com/ndom91/svelte-infinite/issues/10) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+4. 🗣 Commented on [#10](https://github.com/ndom91/svelte-infinite/issues/10#issuecomment-7847559379) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+5. 🔒 Closed issue [#11](https://github.com/ndom91/svelte-infinite/issues/11) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
 <!--END_SECTION:activity-->
 
 🔩 [nixconfig](https://github.com/ndom91/nixos-config) | [dotfiles](https://github.com/ndom91/dotfiles)
