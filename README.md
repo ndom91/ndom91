@@ -26,11 +26,11 @@ Building super-human support with [Plain](https://plain.com) and side projects l
 ### Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#8](https://github.com/ndom91/svelte-infinite/issues/8) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-2. 🗣 Commented on [#8](https://github.com/ndom91/svelte-infinite/issues/8#issuecomment-7847561107) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-3. 🔒 Closed issue [#10](https://github.com/ndom91/svelte-infinite/issues/10) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-4. 🗣 Commented on [#10](https://github.com/ndom91/svelte-infinite/issues/10#issuecomment-7847559379) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-5. 🔒 Closed issue [#11](https://github.com/ndom91/svelte-infinite/issues/11) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+1. 🗣 Commented on [#455](https://github.com/MaxGramser/homeassistant_espscreen/pull/455#issuecomment-7848982315) in [MaxGramser/homeassistant_espscreen](https://github.com/MaxGramser/homeassistant_espscreen)
+2. 🔒 Closed issue [#8](https://github.com/ndom91/svelte-infinite/issues/8) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+3. 🗣 Commented on [#8](https://github.com/ndom91/svelte-infinite/issues/8#issuecomment-7847561107) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+4. 🔒 Closed issue [#10](https://github.com/ndom91/svelte-infinite/issues/10) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+5. 🗣 Commented on [#10](https://github.com/ndom91/svelte-infinite/issues/10#issuecomment-7847559379) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
 <!--END_SECTION:activity-->
 
 🔩 [nixconfig](https://github.com/ndom91/nixos-config) | [dotfiles](https://github.com/ndom91/dotfiles)
