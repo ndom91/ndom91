@@ -26,11 +26,11 @@ Building super-human support with [Plain](https://plain.com) and side projects l
 ### Latest Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#4](https://github.com/ndom91/homeassistant_espscreen_android/pull/4) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
-2. 💪 Opened PR [#3](https://github.com/ndom91/homeassistant_espscreen_android/pull/3) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
-3. 💪 Opened PR [#2](https://github.com/ndom91/homeassistant_espscreen_android/pull/2) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
-4. 🔒 Closed issue [#2](https://github.com/ndom91/svelte-infinite/issues/2) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-5. 🔒 Closed issue [#1](https://github.com/ndom91/svelte-infinite/issues/1) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+1. 🎉 Merged PR [#7](https://github.com/ndom91/homeassistant_espscreen_android/pull/7) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+2. 🎉 Merged PR [#6](https://github.com/ndom91/homeassistant_espscreen_android/pull/6) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+3. 💪 Opened PR [#7](https://github.com/ndom91/homeassistant_espscreen_android/pull/7) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+4. 💪 Opened PR [#6](https://github.com/ndom91/homeassistant_espscreen_android/pull/6) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+5. 🎉 Merged PR [#5](https://github.com/ndom91/homeassistant_espscreen_android/pull/5) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
 <!--END_SECTION:activity-->
 
 🔩 [nixconfig](https://github.com/ndom91/nixos-config) | [dotfiles](https://github.com/ndom91/dotfiles)
