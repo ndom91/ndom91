@@ -26,11 +26,11 @@ Building super-human support with [Plain](https://plain.com) and side projects l
 ### Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/ndom91/homeassistant_espscreen_android/pull/7) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
-2. 🎉 Merged PR [#6](https://github.com/ndom91/homeassistant_espscreen_android/pull/6) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
-3. 💪 Opened PR [#7](https://github.com/ndom91/homeassistant_espscreen_android/pull/7) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
-4. 💪 Opened PR [#6](https://github.com/ndom91/homeassistant_espscreen_android/pull/6) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
-5. 🎉 Merged PR [#5](https://github.com/ndom91/homeassistant_espscreen_android/pull/5) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+1. 🎉 Merged PR [#1](https://github.com/ndom91/domino-frame/pull/1) in [ndom91/domino-frame](https://github.com/ndom91/domino-frame)
+2. 🎉 Merged PR [#8](https://github.com/ndom91/homeassistant_espscreen_android/pull/8) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+3. 💪 Opened PR [#1](https://github.com/ndom91/domino-frame/pull/1) in [ndom91/domino-frame](https://github.com/ndom91/domino-frame)
+4. 💪 Opened PR [#8](https://github.com/ndom91/homeassistant_espscreen_android/pull/8) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+5. 🎉 Merged PR [#7](https://github.com/ndom91/homeassistant_espscreen_android/pull/7) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
 <!--END_SECTION:activity-->
 
 🔩 [nixconfig](https://github.com/ndom91/nixos-config) | [dotfiles](https://github.com/ndom91/dotfiles)
