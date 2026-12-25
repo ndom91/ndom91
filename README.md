@@ -26,11 +26,11 @@ Building super-human support with [Plain](https://plain.com) and side projects l
 ### Latest Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#2](https://github.com/ndom91/svelte-infinite/issues/2) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-2. 🔒 Closed issue [#1](https://github.com/ndom91/svelte-infinite/issues/1) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-3. 🗣 Commented on [#2](https://github.com/ndom91/svelte-infinite/issues/2#issuecomment-7869120415) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-4. 🗣 Commented on [#1](https://github.com/ndom91/svelte-infinite/issues/1#issuecomment-7869120159) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
-5. 🗣 Commented on [#455](https://github.com/MaxGramser/homeassistant_espscreen/pull/455#issuecomment-7848982315) in [MaxGramser/homeassistant_espscreen](https://github.com/MaxGramser/homeassistant_espscreen)
+1. 💪 Opened PR [#4](https://github.com/ndom91/homeassistant_espscreen_android/pull/4) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+2. 💪 Opened PR [#3](https://github.com/ndom91/homeassistant_espscreen_android/pull/3) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+3. 💪 Opened PR [#2](https://github.com/ndom91/homeassistant_espscreen_android/pull/2) in [ndom91/homeassistant_espscreen_android](https://github.com/ndom91/homeassistant_espscreen_android)
+4. 🔒 Closed issue [#2](https://github.com/ndom91/svelte-infinite/issues/2) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
+5. 🔒 Closed issue [#1](https://github.com/ndom91/svelte-infinite/issues/1) in [ndom91/svelte-infinite](https://github.com/ndom91/svelte-infinite)
 <!--END_SECTION:activity-->
 
 🔩 [nixconfig](https://github.com/ndom91/nixos-config) | [dotfiles](https://github.com/ndom91/dotfiles)
